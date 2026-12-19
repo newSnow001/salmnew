@@ -1,376 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1784422059478174');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1784422059478174&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HAN</title>
-
+<meta name="theme-color" content="#101827">
+<title>Community | Join Telegram</title>
 <style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f7f5f4;
-  color: #171717;
-}
-
-.container {
-  max-width: 680px;
-  margin: auto;
-  padding: 45px 20px 30px;
-  text-align: center;
-}
-
-.profile {
-  width: 220px;
-  height: 220px;
-  border-radius: 50%;
-  border: 13px solid white;
-  object-fit: cover;
-  box-shadow: 0 10px 35px #ddd;
-}
-
-h1 {
-  font-size: 43px;
-  margin: 40px 0 25px;
-  font-weight: 900;
-}
-
-h1 span {
-  color: #e34335;
-}
-
-.subtitle {
-  font-size: 25px;
-  font-weight: bold;
-}
-
-.description {
-  font-size: 23px;
-  color: #777;
-  margin-top: 22px;
-}
-
-.trusted {
-  font-size: 20px;
-  color: #666;
-  margin: 25px 0 45px;
-}
-
-.join {
-  display: inline-block;
-  padding: 24px 38px;
-  border-radius: 60px;
-  color: white;
-  font-size: 25px;
-  font-weight: bold;
-  text-decoration: none;
-  background: linear-gradient(100deg,#ed3039,#ff6500);
-  box-shadow: 0 15px 30px #ed493c45;
-  margin: 0 auto 55px;
-}
-
-.section-title {
-  color: #d43d43;
-  font-size: 23px;
-  font-weight: 900;
-  margin: 15px 0 22px;
-}
-
-.earnings {
-  background: white;
-  border: 1px solid #e2e2e2;
-  border-radius: 28px;
-  overflow: hidden;
-  text-align: left;
-  box-shadow: 0 8px 25px #0000000b;
-}
-
-.earning-header {
-  padding: 25px 30px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 23px;
-  font-weight: bold;
-  border-bottom: 1px solid #ddd;
-}
-
-.live {
-  background: #e8f8ee;
-  color: #159b55;
-  border-radius: 30px;
-  padding: 10px 18px;
-  font-size: 17px;
-}
-
-.scroll-box {
-  height: 450px;
-  overflow: hidden;
-  position: relative;
-}
-
-.scroll-content {
-  animation: scrollUp 22s linear infinite;
-}
-
-.scroll-box:hover .scroll-content {
-  animation-play-state: paused;
-}
-
-@keyframes scrollUp {
-  0% {
-    transform: translateY(0);
-  }
-  100% {
-    transform: translateY(-50%);
-  }
-}
-
-.person {
-  height: 86px;
-  padding: 15px 22px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  border-bottom: 1px solid #e1e1e1;
-  font-size: 20px;
-  font-weight: bold;
-}
-
-.person-left {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.avatar {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  background: #e7f0f6;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 24px;
-}
-
-.profit {
-  color: #159b55;
-  font-size: 18px;
-  white-space: nowrap;
-}
-
-.bottom-btn {
-  margin: 48px auto 35px;
-}
-
-.disclaimer {
-  font-size: 17px;
-  line-height: 1.8;
-  color: #777;
-}
-
-.agency {
-  margin-top: 15px;
-  font-weight: bold;
-  color: #888;
-}
-
-@media(max-width:480px) {
-  .container {
-    padding: 45px 18px 25px;
-  }
-
-  .profile {
-    width: 220px;
-    height: 220px;
-  }
-
-  h1 {
-    font-size: 36px;
-  }
-
-  .subtitle {
-    font-size: 21px;
-  }
-
-  .description {
-    font-size: 19px;
-  }
-
-  .trusted {
-    font-size: 17px;
-  }
-
-  .join {
-    font-size: 21px;
-    padding: 22px 28px;
-  }
-
-  .section-title {
-    font-size: 20px;
-  }
-
-  .earning-header {
-    font-size: 20px;
-    padding: 22px;
-  }
-
-  .person {
-    font-size: 17px;
-    padding: 12px 15px;
-  }
-
-  .profit {
-    font-size: 15px;
-  }
-
-  .scroll-box {
-    height: 450px;
-  }
-}
+:root{--bg:#101827;--panel:#172438;--ink:#f5f8ff;--muted:#aab8cc;--cyan:#58e0d0;--blue:#6da8ff;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#25466a 0,transparent 48%),var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;min-height:100vh}
+.wrap{width:min(100% - 30px,470px);margin:auto;padding:22px 0 28px}.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:25px}.brand{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:#cbd8e9;font-weight:800}.brand img{width:38px;height:38px;border-radius:13px;object-fit:cover;border:1px solid var(--line)}.status{font-size:11px;color:var(--cyan);border:1px solid rgba(88,224,208,.35);padding:7px 10px;border-radius:30px}
+.hero{text-align:center;padding:24px 19px 22px;border:1px solid var(--line);border-radius:27px;background:linear-gradient(155deg,rgba(255,255,255,.09),rgba(255,255,255,.025));box-shadow:0 24px 65px rgba(0,0,0,.22);position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:rgba(88,224,208,.10);filter:blur(45px);top:-140px;left:calc(50% - 110px)}
+.logo{width:86px;height:86px;object-fit:cover;border-radius:25px;border:1px solid rgba(255,255,255,.25);box-shadow:0 10px 28px rgba(0,0,0,.25);position:relative}.eyebrow{margin:20px 0 9px;color:var(--cyan);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(27px,7vw,36px);line-height:1.12;margin:0 auto 12px;max-width:370px;letter-spacing:-.04em}.hero p{font-size:14px;line-height:1.7;color:var(--muted);margin:0 auto;max-width:340px}
+.join-area{margin:23px auto 20px;max-width:340px;padding:15px;border-radius:20px;background:linear-gradient(110deg,rgba(88,224,208,.13),rgba(109,168,255,.13));border:1px solid rgba(88,224,208,.28)}.join-label{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#c6d6e9;font-weight:800;margin-bottom:11px}.join{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:57px;border-radius:15px;background:linear-gradient(100deg,var(--cyan),#8de9d9);color:#09202a;text-decoration:none;font-size:15px;font-weight:900;box-shadow:0 9px 24px rgba(88,224,208,.2);transition:transform .2s,filter .2s}.join:active{transform:scale(.98)}.join svg{width:21px;height:21px}.micro{font-size:11px;color:#b6c5d8;margin-top:10px}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;text-align:left}.feature{padding:14px 13px;border:1px solid var(--line);border-radius:16px;background:rgba(9,18,31,.28)}.feature b{display:block;font-size:12px;margin-bottom:5px}.feature span{display:block;font-size:11px;line-height:1.5;color:var(--muted)}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--cyan);margin-right:6px}
+.note{font-size:11px;line-height:1.65;color:#91a2b8;text-align:center;margin:18px 8px 0}.footer{padding:21px 8px 0;text-align:center;color:#8293aa;font-size:10px;line-height:1.8}.links{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-bottom:9px}.links button{border:0;background:none;color:#b9c8db;text-decoration:underline;text-underline-offset:3px;font:inherit;cursor:pointer;padding:4px}.credit{letter-spacing:.16em;font-weight:800;color:#dce8f7;margin-top:8px}.credit a{color:var(--cyan);text-decoration:none}
+dialog{width:min(92vw,440px);border:1px solid var(--line);border-radius:20px;background:#172438;color:var(--ink);padding:22px;box-shadow:0 20px 70px #0009}dialog::backdrop{background:#030914c9}.modal-title{font-size:19px;font-weight:850;margin:0 0 12px}.modal-copy{font-size:13px;line-height:1.7;color:#bdc9d8}.modal-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.modal-actions button{border:1px solid var(--line);border-radius:11px;padding:10px 14px;background:#22364f;color:white;font-weight:700;cursor:pointer}.modal-actions .primary{background:var(--cyan);color:#09202a;border:0}
+@media(min-width:600px){.wrap{padding-top:38px}.hero{padding:30px 24px 25px}}
 </style>
 </head>
-
 <body>
+<main class="wrap">
+  <header class="top">
+    <div class="brand"><img src="logo.png" alt="Community logo"><span>YOUR BRAND</span></div>
+    <span class="status"><span class="dot"></span>COMMUNITY</span>
+  </header>
 
-<div class="container">
+  <section class="hero">
+    <img class="logo" src="logo.png" alt="Your community logo">
+    <div class="eyebrow">YOU'RE INVITED</div>
+    <h1>Be Part of Our<br>Growing Community</h1>
+    <p>Connect with the community and explore shared updates, useful resources and learning content in one place.</p>
 
-  <!-- PROFILE PHOTO -->
-  <img class="profile"
-  src="logo.png"
-  alt="HAZI SALMAN MEMON">
-
-  <h1>HAZI<span> SALMAN MEMON</span></h1>
-
-  <div class="subtitle">
-    📈 India's Best Stock Market Channel
-  </div>
-
-  <div class="description">
-    Start your jackpot profit journey today!
-  </div>
-
-  <div class="trusted">
-    ✅ Trusted by 2,00,000+ members
-  </div>
-
-  <!-- FIRST JOIN BUTTON -->
-  <a href="https://t.me/+1Du6kTVXlJ82Y2E1" class="join">
-    🚀 JOIN OUR TELEGRAM
-  </a>
-
-  <div class="section-title">
-    🔴 LIVE CLIENT PROFITS
-  </div>
-
-  <!-- EARNINGS BOX -->
-  <div class="earnings">
-
-    <div class="earning-header">
-      Today's Earnings
-      <span class="live">● LIVE</span>
+    <!-- Main Telegram CTA: intentionally centered in the page -->
+    <div class="join-area">
+      <div class="join-label">Join our Telegram community</div>
+      <a class="join" href="https://t.me/YOUR_TELEGRAM_USERNAME" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.7 4.3 18.6 19c-.2 1- .8 1.3-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.8.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.6-.2L7.2 13.2l-4.4-1.4c-1-.3-1-1 .2-1.5L20.2 3.7c.9-.3 1.7.2 1.5.6Z"/></svg>
+        Join Free Telegram
+      </a>
+      <div class="micro">Tap the button above to open Telegram</div>
     </div>
 
-    <div class="scroll-box">
-
-      <div class="scroll-content" id="earningList">
-
-        <div class="person">
-          <div class="person-left">
-            <div class="avatar">👤</div> Priya
-          </div>
-          <div class="profit">▲ Sample +₹76,980</div>
-        </div>
-
-        <div class="person">
-          <div class="person-left">
-            <div class="avatar">👤</div> Rohit
-          </div>
-          <div class="profit">▲ Sample +₹1,05,340</div>
-        </div>
-
-        <div class="person">
-          <div class="person-left">
-            <div class="avatar">👤</div> Jignesh
-          </div>
-          <div class="profit">▲ Sample +₹88,420</div>
-        </div>
-
-        <div class="person">
-          <div class="person-left">
-            <div class="avatar">👤</div> Hetal
-          </div>
-          <div class="profit">▲ Sample +₹1,21,075</div>
-        </div>
-
-        <div class="person">
-          <div class="person-left">
-            <div class="avatar">👤</div> Bhavesh
-          </div>
-          <div class="profit">▲ Sample +₹64,390</div>
-        </div>
-
-        <div class="person">
-          <div class="person-left">
-            <div class="avatar">👤</div> Meera
-          </div>
-          <div class="profit">▲ Sample +₹58,410</div>
-        </div>
-
-      </div>
-
+    <div class="features">
+      <div class="feature"><b>✦ Useful Updates</b><span>Stay informed with posts shared by the community.</span></div>
+      <div class="feature"><b>✦ Learning Resources</b><span>Explore helpful information at your own pace.</span></div>
     </div>
-  </div>
+  </section>
 
-  <!-- SECOND JOIN BUTTON -->
-  <div class="bottom-btn">
-    <a href="https://t.me/+1Du6kTVXlJ82Y2E1" class="join">
-      🚀 JOIN FREE NOW
-    </a>
-  </div>
+  <p class="note">Please review the information shared in the community independently. Do not share passwords, OTPs or sensitive personal information.</p>
+  <footer class="footer">
+    <nav class="links">
+      <button type="button" onclick="openModal('privacy')">Privacy Policy</button>
+      <button type="button" onclick="openModal('disclaimer')">Disclaimer</button>
+      <button type="button" onclick="openModal('cookies')">Cookie Settings</button>
+    </nav>
+    <div>© <span id="year"></span> YOUR BRAND. All rights reserved.</div>
+    <div class="credit">AD MANAGE BY <a href="https://t.me/YOUR_SNOWADS_TELEGRAM" target="_blank" rel="noopener noreferrer">SNOWADS</a></div>
+  </footer>
+</main>
 
-  <div class="disclaimer">
-    Stock market investments are subject to market risks.
-    We are not SEBI registered. Content is for educational
-    purposes only. Past performance does not guarantee
-    future returns.
-    <br>
-    ©️ 2026 HAZI SALMAN MEMON
-  </div>
-
-  <div class="agency">
-    DCV Ventures
-  </div>
-
-</div>
-
+<dialog id="infoModal">
+  <h2 class="modal-title" id="modalTitle"></h2>
+  <div class="modal-copy" id="modalCopy"></div>
+  <div class="modal-actions" id="modalActions"><button class="primary" onclick="document.getElementById('infoModal').close()">Close</button></div>
+</dialog>
 <script>
-// Duplicate rows for seamless continuous scrolling
-const list = document.getElementById("earningList");
-list.innerHTML += list.innerHTML;
+document.getElementById('year').textContent = new Date().getFullYear();
+const modal = document.getElementById('infoModal');
+function openModal(type){
+  const title=document.getElementById('modalTitle'), copy=document.getElementById('modalCopy'), actions=document.getElementById('modalActions');
+  actions.innerHTML='<button class="primary" onclick="document.getElementById(\\'infoModal\\').close()">Close</button>';
+  if(type==='privacy'){
+    title.textContent='Privacy Policy';
+    copy.textContent='Replace this sample with your actual privacy practices before publishing. Explain what information your website collects, why it is collected, whether analytics or Meta Pixel is used, how cookies work, who receives data, and how visitors can contact you about privacy. Do not claim that no data is collected unless that is accurate.';
+  }else if(type==='disclaimer'){
+    title.textContent='Disclaimer';
+    copy.textContent='This page is for general community information only. Content shared through Telegram may be provided by third parties and may not be independently verified. Please use your own judgment, verify information from reliable sources, and do not treat community posts as professional advice.';
+  }else{
+    title.textContent='Cookie Settings';
+    copy.textContent='This sample page does not set optional analytics cookies by itself. If you add analytics, advertising pixels or other tracking tools, explain them here and obtain any consent required by applicable law before activating them.';
+    actions.innerHTML='<button onclick="document.getElementById(\\'infoModal\\').close()">Close</button><button class="primary" onclick="document.getElementById(\\'infoModal\\').close()">Save preference</button>';
+  }
+  modal.showModal();
+}
 </script>
-
 </body>
 </html>
